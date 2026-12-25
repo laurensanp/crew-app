@@ -86,3 +86,5 @@ Rechts neben dem Chat siehst du live, was der Bot auf seinem Linux-Rechner tut. 
 
 Der Zugang liegt nur in der Anmeldeinformationsverwaltung von Windows. Von außen verbindet sich Crew nur über https. Neue Geräte meldest du mit einem QR-Code oder acht Ziffern an und kannst sie jederzeit abmelden, auf Wunsch gibt es Passkeys mit Windows Hello.
 
+Was deinen PC verlässt und was nicht, steht in [DATENSCHUTZ.md](DATENSCHUTZ.md).
+

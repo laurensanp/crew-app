@@ -1,0 +1,39 @@
+# Datenschutz
+
+Stand: 25. Dezember 2026. Gilt für Crew für Windows und den Server, den Crew auf deinem PC einrichtet.
+
+**Kurz:** Crew hat keinen eigenen Dienst im Internet. Der Entwickler bekommt keine Daten von dir, es gibt keine Werbung und keine Statistik.
+
+## Was auf deinem PC bleibt
+
+- Chats, Bots, ihr Gedächtnis und deine Dateien liegen auf dem Server, mit dem du Crew verbindest. Richtest du ihn mit Crew ein, ist das eine abgeschottete Linux-Umgebung auf deinem PC.
+- Deine Einstellungen und ein kurzes Protokoll mit technischen Meldungen liegen im Ordner von Crew.
+- Der Zugang zum Server liegt in der Anmeldeinformationsverwaltung von Windows, dein Zugang zu Claude auf dem Server.
+
+## Was deinen PC verlässt
+
+- **Anthropic (Claude):** Schreibst du einem Bot, gehen deine Nachricht, der nötige Verlauf und Dateien, die der Bot dafür liest, über deinen eigenen Zugang an Claude. Dort gelten die [Datenschutzhinweise von Anthropic](https://www.anthropic.com/legal/privacy).
+- **Dein Server:** Läuft er nicht auf diesem PC, gehen die Chats verschlüsselt dorthin.
+- **Konnektoren:** Verbindest du Gmail, einen Kalender oder einen anderen Dienst, tauscht der Bot mit ihm die Daten aus, die er für deine Aufgabe braucht. Das geschieht erst, wenn du es erlaubst. Du kannst es je Bot wieder abschalten.
+- **Webseiten:** Nutzt ein Bot den Browser, ruft er die Seiten von deinem Anschluss aus auf.
+- **Downloads:** Beim Einrichten kommen Linux, Claude Code und Plugins von ihren Herstellern, zum Beispiel Microsoft, Canonical, Anthropic und Hugging Face. Kommt Crew nicht aus dem Microsoft Store, fragt sie außerdem bei GitHub nach neuen Versionen. Diese Anbieter sehen dabei deine IP-Adresse.
+
+## Mikrofon und Bildschirm
+
+- Das Mikrofon ist nur an, wenn du mit einem Bot telefonierst. Deine Sprache wird auf deinem Server in Text umgewandelt, der Text geht an Claude.
+- Bildschirmfotos entstehen nur, wenn du sie auslöst, beim Vormachen oder wenn du einem Bot ein Programm freigibst. Crew fragt vorher, für welche. Mit Esc hältst du es sofort an. Was der Bot dabei sieht, geht an Claude.
+
+## Löschen
+
+- Einzelne Bots und Chats löschst du in Crew.
+- Den Server löschst du mit allem darin über das Crew-Setup, in der Version aus dem Microsoft Store unter Einstellungen, Server.
+- Crew selbst entfernst du in den Einstellungen von Windows.
+- Was schon bei Anthropic oder einem verbundenen Dienst liegt, löschst du dort.
+
+## Künstliche Intelligenz
+
+Antworten der Bots erzeugt eine künstliche Intelligenz. Sie können falsch sein. Unangemessene Inhalte meldest du in Crew unter Einstellungen, Allgemein, „Etwas melden“.
+
+## Kontakt
+
+Fragen und Meldungen: [github.com/laurensanp/crew-app/issues](https://github.com/laurensanp/crew-app/issues). Schreib dort nichts Vertrauliches hinein, die Seite ist öffentlich.
