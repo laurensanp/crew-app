@@ -1,8 +1,8 @@
 # Crew: installieren, aktualisieren, einstellen, entfernen.
 #   irm https://raw.githubusercontent.com/laurensanp/crew-app/main/install.ps1 | iex
-param([switch]$Update)   # vom Update-Knopf in Crew: ohne Menü
+param([switch]$Update)   # ohne Menü, so ruft es Crew bis 0.23.0 auf
 $ErrorActionPreference = 'Stop'
-$version = '0.23.0'   # wie in Cargo.toml und der Release-Tag
+$version = '0.24.0'   # wie in Cargo.toml und der Release-Tag
 $dir = Join-Path $env:LOCALAPPDATA 'Crew'
 $exe = Join-Path $dir 'crew.exe'
 $auto = Join-Path ([Environment]::GetFolderPath('Startup')) 'Crew.lnk'
@@ -25,20 +25,12 @@ function Installieren {
     $neu = -not (Test-Path $exe)
     New-Item -ItemType Directory -Force $dir | Out-Null
     # erst alles holen, dann die laufende Crew beenden: scheitert der Download, bleibt die alte
-    $gebaut = if ($PSScriptRoot) { Join-Path $PSScriptRoot 'target\release\crew.exe' }
-    if ($gebaut -and (Test-Path $gebaut)) {
-        [IO.File]::WriteAllBytes("$exe.neu", [IO.File]::ReadAllBytes($gebaut))
-        [IO.File]::WriteAllBytes("$dir\crew.ico", [IO.File]::ReadAllBytes("$PSScriptRoot\crew.ico"))
-        [IO.File]::WriteAllBytes("$dir\crew.png", [IO.File]::ReadAllBytes("$PSScriptRoot\crew.png"))
-        [IO.File]::WriteAllText("$dir\quelle.txt", $PSScriptRoot)   # dort sieht Crew nach neuen Versionen
-        $s = Join-Path $PSScriptRoot 'setup\target\ausgabe\Crew-Setup.exe'
-        if (Test-Path $s) { [IO.File]::WriteAllBytes("$dir\setup.exe.neu", [IO.File]::ReadAllBytes($s)) }
-    } else {
-        $ProgressPreference = 'SilentlyContinue'
-        Invoke-WebRequest -UseBasicParsing "https://github.com/laurensanp/crew-app/releases/download/v$version/crew.bin" -OutFile "$exe.neu"
-        foreach ($f in 'crew.ico', 'crew.png') { Invoke-WebRequest -UseBasicParsing "https://github.com/laurensanp/crew-app/releases/download/v$version/$f" -OutFile "$dir\$f" }
-        Invoke-WebRequest -UseBasicParsing "https://github.com/laurensanp/crew-app/releases/download/v$version/Crew-Setup.exe" -OutFile "$dir\setup.exe.neu"
-    }
+    $ProgressPreference = 'SilentlyContinue'
+    $von = "https://github.com/laurensanp/crew-app/releases/download/v$version"
+    Invoke-WebRequest -UseBasicParsing "$von/crew.bin" -OutFile "$exe.neu"
+    foreach ($f in 'crew.ico', 'crew.png') { Invoke-WebRequest -UseBasicParsing "$von/$f" -OutFile "$dir\$f" }
+    Invoke-WebRequest -UseBasicParsing "$von/Crew-Setup.exe" -OutFile "$dir\setup.exe.neu"
+    Remove-Item -Force "$dir\quelle.txt" -ErrorAction SilentlyContinue   # bis 0.23.0 kam Crew auch aus dem Projektordner
     Stoppen
     Move-Item -Force "$exe.neu" $exe
     # das Setup muss zur selben Version gehoeren, sonst haelt es Crew fuer neuer als sich selbst; ist es gerade offen, kommt es beim naechsten Mal dran
