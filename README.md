@@ -45,6 +45,10 @@ Plugins kommen und gehen einzeln, jederzeit. Auf derselben Seite hältst du den 
 
 **Du entscheidest.** Will ein Bot etwas auf deinem PC ausführen, fragt er vorher. Erlaubt ist es erst mit einem Klick auf den Knopf, nie durch einen Satz im Chat.
 
+**Bildschirm zeigen.** Ein Knopf neben dem Textfeld, und der Bot sieht bei jeder Frage, was gerade auf deinem Bildschirm ist. Du beendest es jederzeit.
+
+**Dokumente.** Bots bauen, lesen und ändern PDF und Word und schicken sie in den Chat.
+
 ### Konnektoren
 
 Braucht ein Bot deine Mails oder den Kalender, schickt er eine Karte. Ein Klick, und er macht von selbst weiter. Angemeldet wird nur einmal, danach legst du für jeden Bot fest, was er benutzen darf.
