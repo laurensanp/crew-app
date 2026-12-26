@@ -20,7 +20,8 @@ Stand: 25. Dezember 2026. Gilt für Crew für Windows und den Server, den Crew a
 
 ## Mikrofon und Bildschirm
 
-- Das Mikrofon ist nur an, wenn du mit einem Bot telefonierst. Deine Sprache wird auf deinem Server in Text umgewandelt, der Text geht an Claude.
+- Das Mikrofon ist nur an, wenn du mit einem Bot telefonierst oder dir deinen PC live ansiehst. Deine Sprache wird auf deinem Server in Text umgewandelt, der Text geht an Claude.
+- Beim Live-Bild deines PCs laufen Bild, PC-Ton und Mikrofon über deinen Server. Ton und Mikrofon bekommt nur, wer mit deinem Konto zuschaut, kein Bot. Ton gibt es nur im Vollbild, das Mikrofon hat dort einen eigenen Knopf zum Ausschalten. Der PC meldet je Übertragung, wenn sie beginnt und wenn das Mikrofon zum ersten Mal angeht. Sind andere im Raum oder im Gespräch, sag ihnen vorher Bescheid.
 - Bildschirmfotos entstehen nur, wenn du sie auslöst, beim Vormachen oder wenn du einem Bot ein Programm freigibst. Crew fragt vorher, für welche. Mit Esc hältst du es sofort an. Was der Bot dabei sieht, geht an Claude.
 
 ## Löschen
