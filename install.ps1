@@ -2,7 +2,7 @@
 #   irm https://raw.githubusercontent.com/laurensanp/crew-app/main/install.ps1 | iex
 param([switch]$Update)   # ohne Menü, so ruft es Crew bis 0.23.0 auf
 $ErrorActionPreference = 'Stop'
-$version = '0.24.0'   # wie in Cargo.toml und der Release-Tag
+$version = '0.24.1'   # wie in Cargo.toml und der Release-Tag
 $dir = Join-Path $env:LOCALAPPDATA 'Crew'
 $exe = Join-Path $dir 'crew.exe'
 $auto = Join-Path ([Environment]::GetFolderPath('Startup')) 'Crew.lnk'
