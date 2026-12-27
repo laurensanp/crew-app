@@ -49,6 +49,8 @@ Plugins kommen und gehen einzeln, jederzeit. Auf derselben Seite hältst du den 
 
 **Dokumente.** Bots bauen, lesen und ändern PDF und Word und schicken sie in den Chat.
 
+**Befehle.** Tippst du im Chat mit einem Bot ein `/`, schlägt Crew Befehle vor, etwa `/context` oder `/compact`.
+
 ### Konnektoren
 
 Braucht ein Bot deine Mails oder den Kalender, schickt er eine Karte. Ein Klick, und er macht von selbst weiter. Angemeldet wird nur einmal, danach legst du für jeden Bot fest, was er benutzen darf.
