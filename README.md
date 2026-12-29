@@ -41,6 +41,8 @@ Plugins kommen und gehen einzeln, jederzeit. Auf derselben Seite hältst du den 
 
 **Chats wie gewohnt.** Einzeln oder in Gruppen, mit Zitaten, Reaktionen, Dateien und Bildschirmfotos. Arbeitet ein Bot länger, kommt jeder Zwischenstand als eigene, fertige Nachricht.
 
+**Anpinnen.** Bots und Gruppen, die du oft brauchst, stehen auf Wunsch ganz oben, am PC und am iPhone gleich: per Rechtsklick, am iPhone lange drücken.
+
 **Telefonieren.** Du sprichst, der Bot antwortet mit Stimme, und du kannst ihm ins Wort fallen. Dabei läuft der Text mit.
 
 **Whiteboard.** Sag, was du brauchst: eine kleine App, einen Plan, eine Mindmap, ein Spiel. Du siehst live zu, wie es entsteht, redest mittendrin dazwischen und benutzt es danach gleich in Crew, auf Wunsch im ganzen Fenster. Klick auf eine Stelle und sag, was sich dort ändern soll. Jede Fassung lässt sich zurückholen.
@@ -62,7 +64,7 @@ Plugins kommen und gehen einzeln, jederzeit. Auf derselben Seite hältst du den 
 Braucht ein Bot deine Mails oder den Kalender, schickt er eine Karte. Ein Klick, und er macht von selbst weiter. Angemeldet wird nur einmal, danach legst du für jeden Bot fest, was er benutzen darf.
 
 <p align="center">
-  <img src="bilder/konnektor.png" width="860" alt="Mila bittet um Zugriff auf Gmail, darunter die Karte mit dem Knopf Erlauben">
+  <img src="bilder/konnektor.png" width="860" alt="Harper bittet um Zugriff auf Gmail, darunter die Karte mit dem Knopf Erlauben">
 </p>
 <p align="center">
   <img src="bilder/konnektoren.png" width="860" alt="Einstellungen, Konnektoren: Gmail und Familienkalender mit einem Schalter je Bot">
@@ -83,12 +85,13 @@ Beim Vormachen steht immer eine rote Anzeige auf dem Bildschirm. Deine Tasten we
 Rechts neben dem Chat siehst du live, was der Bot auf seinem Linux-Rechner tut. Ein Klick aufs Bild, und du bedienst ihn selbst. Darunter stehen seine Routinen: Aufgaben, die er nach Plan erledigt, auch zu mehreren Zeiten, mit Testlauf und Verlauf.
 
 <p align="center">
-  <img src="bilder/rechner.png" width="860" alt="Chat mit Bruno, rechts sein Linux-Rechner mit einer Tabelle und darunter zwei Routinen">
+  <img src="bilder/rechner.png" width="860" alt="Chat mit Mason, rechts sein Linux-Rechner mit einer Tabelle und darunter zwei Routinen">
 </p>
 
 ### Und sonst
 
 - Fast jeder Knopf geht auch mit Tab und Enter
+- Rechtsklick auf Nachrichten, Chats, Werke, Routinen und das Textfeld zeigt, was dort geht
 - Hell und dunkel, vier Schriftgrößen, weiche Animationen mit der Bildrate deines Monitors
 - Läuft im Infobereich weiter und meldet neue Nachrichten
 - Ohne Verbindung warten Nachrichten und gehen von selbst raus, solange Crew läuft
