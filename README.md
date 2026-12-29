@@ -23,6 +23,8 @@ Die Zeile öffnet das Crew-Setup. Dort legst du deinen Crew Account an: Name, E-
 
 Später aktualisiert dieselbe Zeile Crew, öffnet die Einstellungen oder entfernt es wieder. Adminrechte braucht sie nicht. Crew sieht auch selbst nach und zeigt „Update“, sobald es eine neue Version gibt.
 
+Crew gibt es auch im [Microsoft Store](https://apps.microsoft.com/detail/9P1VPTLJLWDP). Der hält sie selbst aktuell, das Konto legst du beim ersten Start an.
+
 Die Bots laufen auf einem Server. Verbinde Crew mit einem, den es schon gibt, oder lass dir einen eigenen auf diesem PC einrichten: Einstellungen, Server.
 
 ### Dein eigener Server
@@ -45,7 +47,7 @@ Plugins kommen und gehen einzeln, jederzeit. Auf derselben Seite hältst du den 
 
 **Anpinnen.** Bots und Gruppen, die du oft brauchst, stehen auf Wunsch ganz oben, am PC und am iPhone gleich: per Rechtsklick, am iPhone lange drücken.
 
-**Telefonieren.** Du sprichst, der Bot antwortet mit Stimme, und du kannst ihm ins Wort fallen. Dabei läuft der Text mit.
+**Telefonieren.** Du sprichst, der Bot antwortet mit Stimme, und du kannst ihm ins Wort fallen. Dabei läuft der Text mit. Mit dem Plugin „Stimme“ klingt jeder Bot anders.
 
 **Whiteboard.** Sag, was du brauchst: eine kleine App, einen Plan, eine Mindmap, ein Spiel. Du siehst live zu, wie es entsteht, redest mittendrin dazwischen und benutzt es danach gleich in Crew, auf Wunsch im ganzen Fenster. Klick auf eine Stelle und sag, was sich dort ändern soll. Jede Fassung lässt sich zurückholen.
 
