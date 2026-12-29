@@ -1,12 +1,12 @@
 # Datenschutz
 
-Stand: 26. Dezember 2026. Gilt für Crew für Windows und den Server, den Crew auf deinem PC einrichtet.
+Stand: 29. Dezember 2026. Gilt für Crew für Windows und den Server, den Crew auf deinem PC einrichtet.
 
 **Kurz:** Crew hat keinen eigenen Dienst im Internet. Der Entwickler bekommt keine Daten von dir, es gibt keine Werbung und keine Statistik.
 
 ## Was auf deinem PC bleibt
 
-- Chats, Bots, ihr Gedächtnis und deine Dateien liegen auf dem Server, mit dem du Crew verbindest. Richtest du ihn mit Crew ein, ist das eine abgeschottete Linux-Umgebung auf deinem PC.
+- Chats, Bots, ihr Gedächtnis, deine Dateien und die Werke vom Whiteboard samt deinen Eingaben darin liegen auf dem Server, mit dem du Crew verbindest. Richtest du ihn mit Crew ein, ist das eine abgeschottete Linux-Umgebung auf deinem PC.
 - Deine Einstellungen und ein kurzes Protokoll mit technischen Meldungen liegen im Ordner von Crew.
 - Der Zugang zum Server liegt in der Anmeldeinformationsverwaltung von Windows, dein Zugang zu Claude auf dem Server.
 
@@ -15,6 +15,7 @@ Stand: 26. Dezember 2026. Gilt für Crew für Windows und den Server, den Crew a
 - **Anthropic (Claude):** Schreibst du einem Bot, gehen deine Nachricht, der nötige Verlauf und Dateien, die der Bot dafür liest, über deinen eigenen Zugang an Claude. Dort gelten die [Datenschutzhinweise von Anthropic](https://www.anthropic.com/legal/privacy).
 - **Dein Server:** Läuft er nicht auf diesem PC, gehen die Chats verschlüsselt dorthin.
 - **Konnektoren:** Verbindest du Gmail, einen Kalender oder einen anderen Dienst, tauscht der Bot mit ihm die Daten aus, die er für deine Aufgabe braucht. Das geschieht erst, wenn du es erlaubst. Du kannst es je Bot wieder abschalten.
+- **Whiteboard:** Was du dort bestellst, deine Bilder dazu und die Stelle, die du anklickst, gehen an Claude. Will ein Bot an einem Werk weiterbauen, kann er auch lesen, was du darin eingetragen hast. Ein Werk selbst kommt erst ins Internet, wenn du es ihm erlaubst. Du kannst das im Menü des Werks wieder abschalten.
 - **Webseiten:** Nutzt ein Bot den Browser, ruft er die Seiten von deinem Anschluss aus auf.
 - **Downloads:** Beim Einrichten kommen Linux, Claude Code und Plugins von ihren Herstellern, zum Beispiel Microsoft, Canonical, Anthropic und Hugging Face. Kommt Crew nicht aus dem Microsoft Store, fragt sie außerdem bei GitHub nach neuen Versionen. Diese Anbieter sehen dabei deine IP-Adresse.
 

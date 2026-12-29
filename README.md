@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="bilder/team.png" width="860" alt="Gruppenchat: Drei Bots planen zusammen ein Essen, unten eine Rückfrage mit den Knöpfen Ja und Nein">
+  <img src="bilder/team.png" width="860" alt="Gruppenchat: Drei Bots planen zusammen ein Essen, unten eine Rückfrage mit Antworten zum Anklicken">
 </p>
 
 ## Installieren
@@ -42,6 +42,12 @@ Plugins kommen und gehen einzeln, jederzeit. Auf derselben Seite hältst du den 
 **Chats wie gewohnt.** Einzeln oder in Gruppen, mit Zitaten, Reaktionen, Dateien und Bildschirmfotos. Arbeitet ein Bot länger, kommt jeder Zwischenstand als eigene, fertige Nachricht.
 
 **Telefonieren.** Du sprichst, der Bot antwortet mit Stimme, und du kannst ihm ins Wort fallen. Dabei läuft der Text mit.
+
+**Whiteboard.** Sag, was du brauchst: eine kleine App, einen Plan, eine Mindmap, ein Spiel. Du siehst live zu, wie es entsteht, redest mittendrin dazwischen und benutzt es danach gleich in Crew, auf Wunsch im ganzen Fenster. Klick auf eine Stelle und sag, was sich dort ändern soll. Jede Fassung lässt sich zurückholen.
+
+<p align="center">
+  <img src="bilder/whiteboard.png" width="860" alt="Whiteboard: eine Packliste fürs Badminton-Turnier, von einem Bot gebaut, mit einem Federball, dem beim Packen Federn wachsen">
+</p>
 
 **Du entscheidest.** Will ein Bot etwas auf deinem PC ausführen, fragt er vorher. Erlaubt ist es erst mit einem Klick auf den Knopf, nie durch einen Satz im Chat.
 
