@@ -1,5 +1,7 @@
 # Datenschutz
 
+[English](PRIVACY.md)
+
 Stand: 29. Dezember 2026. Gilt für Crew für Windows und den Server, den Crew auf deinem PC einrichtet.
 
 **Kurz:** Deine Chats, Bots und Dateien bekommt der Entwickler nie. Ab Version 1.0.0 braucht Crew einen Crew Account. Dafür speichert der Lizenzserver die Angaben, die unter „Crew Account“ stehen. Es gibt keine Werbung und keine Statistik.

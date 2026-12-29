@@ -1,109 +1,113 @@
 <p align="center">
-  <img src="crew.png" width="112" alt="Logo von Crew">
+  <img src="crew.png" width="112" alt="Crew logo">
 </p>
 
 <h1 align="center">Crew</h1>
 
 <p align="center">
-  Chatten und telefonieren mit deinen eigenen Bots.<br>
-  Ein echtes Windows-Programm, komplett in Rust. Kein Browser, keine eingebettete Webseite.
+  Chat and call with your own bots.<br>
+  A real Windows program, written entirely in Rust. No browser, no embedded web page.
 </p>
+
+<p align="center">English | <a href="README.de.md">Deutsch</a></p>
 
 <p align="center">
-  <img src="bilder/team.png" width="860" alt="Gruppenchat: Drei Bots planen zusammen ein Essen, unten eine Rückfrage mit Antworten zum Anklicken">
+  <img src="bilder/team.png" width="860" alt="Group chat: three bots plan a dinner together, with a question and clickable answers at the bottom">
 </p>
 
-## Installieren
+## Install
 
 ```powershell
 irm https://raw.githubusercontent.com/laurensanp/crew-app/main/install.ps1 | iex
 ```
 
-Die Zeile öffnet das Crew-Setup. Dort legst du deinen Crew Account an: Name, E-Mail, Passwort und der Lizenzschlüssel, den du vom Entwickler bekommst. Auf weiteren Geräten reichen E-Mail und Passwort. Ist das Passwort weg, setzt du mit dem Lizenzschlüssel ein neues.
+This line opens the Crew setup. There you create your Crew account: name, email, password and the license key you get from the developer. On further devices, email and password are enough. If you lose the password, you set a new one with the license key.
 
-Später aktualisiert dieselbe Zeile Crew, öffnet die Einstellungen oder entfernt es wieder. Adminrechte braucht sie nicht. Crew sieht auch selbst nach und zeigt „Update“, sobald es eine neue Version gibt.
+Later, the same line updates Crew, opens the settings or removes it. It needs no admin rights. Crew also checks by itself and shows “Update” as soon as there is a new version.
 
-Crew gibt es auch im [Microsoft Store](https://apps.microsoft.com/detail/9P1VPTLJLWDP). Der hält sie selbst aktuell, das Konto legst du beim ersten Start an.
+Crew is also available in the [Microsoft Store](https://apps.microsoft.com/detail/9P1VPTLJLWDP). The Store keeps it up to date, and you create the account on first start.
 
-Die Bots laufen auf einem Server. Verbinde Crew mit einem, den es schon gibt, oder lass dir einen eigenen auf diesem PC einrichten: Einstellungen, Server.
+The bots run on a server. Connect Crew to one that already exists, or have your own set up on this PC: Settings, Server.
 
-### Dein eigener Server
+### Your own server
 
-Der Assistent prüft deinen PC, legt eine abgeschottete Linux-Umgebung (WSL) an und öffnet am Ende die Anmeldeseite von Claude. Schwarze Fenster gibt es dabei keine. Deine Dateien sehen die Bots darin nicht. Er braucht rund 4 GB, Windows 10 (2004) oder neuer, einen Prozessor von Intel oder AMD und einen eigenen Zugang zu Claude: ein Abo oder einen API-Schlüssel, der nach Verbrauch bezahlt wird. Fehlt WSL noch, fragt Windows einmal nach Adminrechten und startet neu.
+The assistant checks your PC, creates an isolated Linux environment (WSL) and finally opens Claude's sign-in page. There are no black console windows. The bots can't see your files from in there. It needs about 4 GB, Windows 10 (2004) or newer, an Intel or AMD processor and your own access to Claude: a subscription or an API key that is billed by usage. If WSL is missing, Windows asks once for admin rights and restarts.
 
-| Plugin | Was es kann | Platz | Braucht |
+| Plugin | What it does | Space | Needs |
 | --- | --- | --- | --- |
-| Browser | Webseiten öffnen, lesen, bedienen | 1,2 GB | |
-| Bot-Rechner | ein eigener kleiner Linux-PC je Bot | 3 GB | Virtualisierung |
-| Zuhören | versteht dich bei Anrufen | 2 GB | |
-| Stimme | Bots sprechen mit eigener Stimme | 8 GB | NVIDIA-Karte |
-| Singen | ganze Lieder | 20 GB | NVIDIA-Karte ab 6 GB |
+| Browser | open, read and use web pages | 1.2 GB | |
+| Bot computers | a small Linux PC of its own for each bot | 3 GB | virtualization |
+| Listening | understands you on calls | 2 GB | |
+| Voice | bots speak with their own voice | 8 GB | NVIDIA card |
+| Singing | whole songs | 20 GB | NVIDIA card with 6 GB or more |
 
-Plugins kommen und gehen einzeln, jederzeit. Auf derselben Seite hältst du den Server an, sicherst Chats und Bots in eine Datei und spielst sie zurück. Er wird mit Crew zusammen aktualisiert.
+Plugins can be added and removed one by one at any time. On the same page you stop the server, back up chats and bots to a file and restore them. It is updated together with Crew.
 
-## Was es kann
+## What it does
 
-**Chats wie gewohnt.** Einzeln oder in Gruppen, mit Zitaten, Reaktionen, Dateien und Bildschirmfotos. Arbeitet ein Bot länger, kommt jeder Zwischenstand als eigene, fertige Nachricht.
+**Your language.** English, German, Spanish, French, Italian, Portuguese, Dutch, Polish and Turkish. You switch under Settings, General, and it applies to all your devices. The bots answer in the language you write in.
 
-**Anpinnen.** Bots und Gruppen, die du oft brauchst, stehen auf Wunsch ganz oben, am PC und am iPhone gleich: per Rechtsklick, am iPhone lange drücken.
+**Chats the way you know them.** One on one or in groups, with quotes, reactions, files and screenshots. If a bot works longer, every interim result arrives as a finished message of its own.
 
-**Telefonieren.** Du sprichst, der Bot antwortet mit Stimme, und du kannst ihm ins Wort fallen. Dabei läuft der Text mit. Mit dem Plugin „Stimme“ klingt jeder Bot anders.
+**Pinning.** Bots and groups you need often stay at the top, the same on PC and iPhone: right-click, or press and hold on iPhone.
 
-**Whiteboard.** Sag, was du brauchst: eine kleine App, einen Plan, eine Mindmap, ein Spiel. Du siehst live zu, wie es entsteht, redest mittendrin dazwischen und benutzt es danach gleich in Crew, auf Wunsch im ganzen Fenster. Klick auf eine Stelle und sag, was sich dort ändern soll. Jede Fassung lässt sich zurückholen.
+**Calls.** You talk, the bot answers with a voice, and you can interrupt it. The text runs along. With the “Voice” plugin every bot sounds different.
 
-<p align="center">
-  <img src="bilder/whiteboard.png" width="860" alt="Whiteboard: eine Packliste fürs Badminton-Turnier, von einem Bot gebaut, mit einem Federball, dem beim Packen Federn wachsen">
-</p>
-
-**Du entscheidest.** Will ein Bot etwas auf deinem PC ausführen, fragt er vorher. Erlaubt ist es erst mit einem Klick auf den Knopf, nie durch einen Satz im Chat.
-
-**Bildschirm zeigen.** Ein Knopf neben dem Textfeld, und der Bot sieht bei jeder Frage, was gerade auf deinem Bildschirm ist. Du beendest es jederzeit.
-
-**Dokumente.** Bots bauen, lesen und ändern PDF und Word und schicken sie in den Chat.
-
-**Befehle.** Tippst du im Chat mit einem Bot ein `/`, schlägt Crew Befehle vor, etwa `/context` oder `/compact`.
-
-### Konnektoren
-
-Braucht ein Bot deine Mails oder den Kalender, schickt er eine Karte. Ein Klick, und er macht von selbst weiter. Angemeldet wird nur einmal, danach legst du für jeden Bot fest, was er benutzen darf.
+**Whiteboard.** Say what you need: a small app, a plan, a mind map, a game. You watch it take shape live, chime in halfway through and then use it right in Crew, in the full window if you like. Click a spot and say what should change there. Every version can be restored.
 
 <p align="center">
-  <img src="bilder/konnektor.png" width="860" alt="Harper bittet um Zugriff auf Gmail, darunter die Karte mit dem Knopf Erlauben">
-</p>
-<p align="center">
-  <img src="bilder/konnektoren.png" width="860" alt="Einstellungen, Konnektoren: Gmail und Familienkalender mit einem Schalter je Bot">
+  <img src="bilder/whiteboard.png" width="860" alt="Whiteboard: a packing list for a badminton tournament built by a bot, with a shuttlecock that grows feathers as you pack">
 </p>
 
-### Marktplatz und Vorlagen
+**You decide.** If a bot wants to run something on your PC, it asks first. Only a click on the button allows it, never a sentence in the chat.
 
-Fertige Bots, Skills, Konnektoren und Plugins zum Aussuchen. Ein Konnektor führt zu deinem Konto bei einem anderen Dienst, ein Plugin läuft auf deinem eigenen Server und braucht keins. Oder du baust deinen eigenen: Figur, Farbe, Name, los. Einen guten Bot gibst du als Code oder Datei weiter. Private Angaben nimmt der Server vorher heraus, und du siehst, was übrig bleibt. Eine Vorlage von anderen zeigt dir erst alles, was in ihr steckt, und bringt keine Rechte mit.
+**Show your screen.** One button next to the text field, and with every question the bot sees what is on your screen. You end it at any time.
 
-### Skills und Vormachen
+**Documents.** Bots create, read and edit PDF and Word files and send them to the chat.
 
-Ein Skill ist eine Anleitung, die der Bot nachliest, wenn sie passt. Du schreibst sie selbst, oder du machst etwas einmal vor, an deinem PC oder auf dem Rechner des Bots, und er schreibt sie auf. Sie gilt erst, wenn du sie sicherst.
+**Commands.** Type a `/` in a chat with a bot and Crew suggests commands such as `/context` or `/compact`.
 
-Beim Vormachen steht immer eine rote Anzeige auf dem Bildschirm. Deine Tasten werden nicht mitgeschrieben, nur wie viele Zeichen es waren. Danach siehst du jeden Schritt und jedes Bild und löschst, was nicht mit soll.
+### Connectors
 
-### Ein eigener Rechner für jeden Bot
-
-Rechts neben dem Chat siehst du live, was der Bot auf seinem Linux-Rechner tut. Ein Klick aufs Bild, und du bedienst ihn selbst. Darunter stehen seine Routinen: Aufgaben, die er nach Plan erledigt, auch zu mehreren Zeiten, mit Testlauf und Verlauf.
+If a bot needs your emails or calendar, it sends a card. One click, and it continues by itself. You sign in only once, then you decide for each bot what it may use.
 
 <p align="center">
-  <img src="bilder/rechner.png" width="860" alt="Chat mit Mason, rechts sein Linux-Rechner mit einer Tabelle und darunter zwei Routinen">
+  <img src="bilder/konnektor.png" width="860" alt="Harper asks for access to Gmail, with a card and the button to allow it below">
+</p>
+<p align="center">
+  <img src="bilder/konnektoren.png" width="860" alt="Settings, Connectors: Gmail and family calendar with a switch for each bot">
 </p>
 
-### Und sonst
+### Marketplace and templates
 
-- Fast jeder Knopf geht auch mit Tab und Enter
-- Rechtsklick auf Nachrichten, Chats, Werke, Routinen und das Textfeld zeigt, was dort geht
-- Hell und dunkel, vier Schriftgrößen, weiche Animationen mit der Bildrate deines Monitors
-- Läuft im Infobereich weiter und meldet neue Nachrichten
-- Ohne Verbindung warten Nachrichten und gehen von selbst raus, solange Crew läuft
-- Gelesen am PC heißt gelesen am iPhone
+Ready-made bots, skills, connectors and plugins to choose from. A connector links to your account with another service, a plugin runs on your own server and needs none. Or build your own: character, color, name, done. You pass on a good bot as a code or file. The server removes private details first, and you see what is left. A template from someone else shows you everything inside first and comes with no permissions.
 
-## Sicherheit
+### Skills and demonstrating
 
-Der Zugang liegt nur in der Anmeldeinformationsverwaltung von Windows. Von außen verbindet sich Crew nur über https. Neue Geräte meldest du mit einem QR-Code oder acht Ziffern an und kannst sie jederzeit abmelden, auf Wunsch gibt es Passkeys mit Windows Hello.
+A skill is a guide the bot looks up when it fits. You write it yourself, or you demonstrate something once, on your PC or on the bot's computer, and the bot writes it down. It only takes effect once you save it.
 
-Was deinen PC verlässt und was nicht, steht in [DATENSCHUTZ.md](DATENSCHUTZ.md).
+While you demonstrate, a red indicator is always on the screen. Your keystrokes are not recorded, only how many characters there were. Afterwards you see every step and picture and delete whatever shouldn't go along.
+
+### A computer for every bot
+
+Next to the chat you see live what the bot is doing on its Linux computer. One click on the picture and you control it yourself. Below it are its routines: tasks it does on a schedule, at several times if you like, with a test run and history.
+
+<p align="center">
+  <img src="bilder/rechner.png" width="860" alt="Chat with Mason, on the right his Linux computer with a spreadsheet and two routines below it">
+</p>
+
+### And also
+
+- Almost every button also works with Tab and Enter
+- Right-click messages, chats, creations, routines and the text field to see what you can do there
+- Light and dark, four text sizes, smooth animations at your monitor's refresh rate
+- Keeps running in the system tray and notifies you of new messages
+- Without a connection, messages wait and are sent by themselves as long as Crew is running
+- Read on the PC means read on the iPhone
+
+## Security
+
+The access is stored only in Windows Credential Manager. From outside, Crew only connects over https. You sign in new devices with a QR code or eight digits and can sign them out at any time. Passkeys with Windows Hello are available if you want them.
+
+What leaves your PC and what doesn't is described in [PRIVACY.md](PRIVACY.md).
 
