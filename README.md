@@ -19,7 +19,9 @@
 irm https://raw.githubusercontent.com/laurensanp/crew-app/main/install.ps1 | iex
 ```
 
-Dieselbe Zeile aktualisiert Crew später, öffnet die Einstellungen oder entfernt es wieder. Adminrechte braucht sie nicht. Crew sieht auch selbst nach und zeigt „Update“, sobald es eine neue Version gibt.
+Die Zeile öffnet das Crew-Setup. Dort legst du deinen Crew Account an: Name, E-Mail, Passwort und der Lizenzschlüssel, den du vom Entwickler bekommst. Auf weiteren Geräten reichen E-Mail und Passwort. Ist das Passwort weg, setzt du mit dem Lizenzschlüssel ein neues.
+
+Später aktualisiert dieselbe Zeile Crew, öffnet die Einstellungen oder entfernt es wieder. Adminrechte braucht sie nicht. Crew sieht auch selbst nach und zeigt „Update“, sobald es eine neue Version gibt.
 
 Die Bots laufen auf einem Server. Verbinde Crew mit einem, den es schon gibt, oder lass dir einen eigenen auf diesem PC einrichten: Einstellungen, Server.
 
