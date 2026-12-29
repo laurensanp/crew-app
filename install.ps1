@@ -2,7 +2,7 @@
 #   irm https://raw.githubusercontent.com/laurensanp/crew-app/main/install.ps1 | iex
 param([switch]$Update)   # ohne Menü, so ruft es Crew bis 0.23.0 auf
 $ErrorActionPreference = 'Stop'
-$version = '0.30.0'   # wie in Cargo.toml und der Release-Tag
+$version = '0.32.0'   # wie in Cargo.toml und der Release-Tag
 $dir = Join-Path $env:LOCALAPPDATA 'Crew'
 $exe = Join-Path $dir 'crew.exe'
 $auto = Join-Path ([Environment]::GetFolderPath('Startup')) 'Crew.lnk'
@@ -30,7 +30,6 @@ function Installieren {
     Invoke-WebRequest -UseBasicParsing "$von/crew.bin" -OutFile "$exe.neu"
     foreach ($f in 'crew.ico', 'crew.png') { Invoke-WebRequest -UseBasicParsing "$von/$f" -OutFile "$dir\$f" }
     Invoke-WebRequest -UseBasicParsing "$von/Crew-Setup.exe" -OutFile "$dir\setup.exe.neu"
-    Remove-Item -Force "$dir\quelle.txt" -ErrorAction SilentlyContinue   # bis 0.23.0 kam Crew auch aus dem Projektordner
     Stoppen
     Move-Item -Force "$exe.neu" $exe
     # das Setup muss zur selben Version gehoeren, sonst haelt es Crew fuer neuer als sich selbst; ist es gerade offen, kommt es beim naechsten Mal dran

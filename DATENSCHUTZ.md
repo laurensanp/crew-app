@@ -17,7 +17,7 @@ Stand: 29. Dezember 2026. Gilt für Crew für Windows und den Server, den Crew a
 - **Konnektoren:** Verbindest du Gmail, einen Kalender oder einen anderen Dienst, tauscht der Bot mit ihm die Daten aus, die er für deine Aufgabe braucht. Das geschieht erst, wenn du es erlaubst. Du kannst es je Bot wieder abschalten.
 - **Whiteboard:** Was du dort bestellst, deine Bilder dazu und die Stelle, die du anklickst, gehen an Claude. Will ein Bot an einem Werk weiterbauen, kann er auch lesen, was du darin eingetragen hast. Ein Werk selbst kommt erst ins Internet, wenn du es ihm erlaubst. Du kannst das im Menü des Werks wieder abschalten.
 - **Webseiten:** Nutzt ein Bot den Browser, ruft er die Seiten von deinem Anschluss aus auf.
-- **Downloads:** Beim Einrichten kommen Linux, Claude Code und Plugins von ihren Herstellern, zum Beispiel Microsoft, Canonical, Anthropic und Hugging Face. Kommt Crew nicht aus dem Microsoft Store, fragt sie außerdem bei GitHub nach neuen Versionen. Diese Anbieter sehen dabei deine IP-Adresse.
+- **Downloads:** Beim Einrichten kommen Linux, Claude Code und Plugins von ihren Herstellern, zum Beispiel Microsoft, Canonical, Anthropic und Hugging Face. Kommt Crew nicht aus dem Microsoft Store, fragt sie außerdem bei GitHub und im Microsoft Store nach neuen Versionen. Diese Anbieter sehen dabei deine IP-Adresse.
 
 ## Mikrofon und Bildschirm
 
