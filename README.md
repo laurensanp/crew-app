@@ -72,7 +72,7 @@ Braucht ein Bot deine Mails oder den Kalender, schickt er eine Karte. Ein Klick,
 
 ### Marktplatz und Vorlagen
 
-Fertige Bots, Skills und Konnektoren zum Aussuchen. Oder du baust deinen eigenen: Figur, Farbe, Name, los. Einen guten Bot gibst du als Code oder Datei weiter. Private Angaben nimmt der Server vorher heraus, und du siehst, was übrig bleibt. Eine Vorlage von anderen zeigt dir erst alles, was in ihr steckt, und bringt keine Rechte mit.
+Fertige Bots, Skills, Konnektoren und Plugins zum Aussuchen. Ein Konnektor führt zu deinem Konto bei einem anderen Dienst, ein Plugin läuft auf deinem eigenen Server und braucht keins. Oder du baust deinen eigenen: Figur, Farbe, Name, los. Einen guten Bot gibst du als Code oder Datei weiter. Private Angaben nimmt der Server vorher heraus, und du siehst, was übrig bleibt. Eine Vorlage von anderen zeigt dir erst alles, was in ihr steckt, und bringt keine Rechte mit.
 
 ### Skills und Vormachen
 
